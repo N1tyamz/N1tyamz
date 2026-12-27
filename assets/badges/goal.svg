@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="282" height="24" viewBox="0 0 282 24">
+  <clipPath id="r"><rect width="282" height="24" rx="6"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="48" height="24" fill="#131c27"/>
+    <rect x="48" width="234" height="24" fill="#334155"/>
+    <rect width="282" height="24" fill="none" stroke="rgba(255,255,255,0.16)" stroke-width="1" rx="6"/>
+  </g>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" font-weight="600" text-anchor="middle">
+    <text x="24.0" y="15.8" fill="#e2e8f0">GOAL</text>
+    <text x="165.0" y="15.8" fill="#ffffff">Red Team Lead @ Lockheed Martin</text>
+  </g>
+</svg>
