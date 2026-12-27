@@ -8,6 +8,7 @@
   <img src="assets/badges/role.svg" alt="Track: Red Team, AI, Web" height="24" />
   <img src="assets/badges/location.svg" alt="Base: Tokyo, JP" height="24" />
   <img src="assets/badges/goal.svg" alt="Goal: Red Team Lead @ Lockheed Martin" height="24" />
+  <a href="https://nityam-portfolio.wasmer.app/"><img src="assets/badges/portfolio.svg" alt="Portfolio: nityam-portfolio.wasmer.app" height="24" /></a>
   <a href="https://endonet-studio.cloud.run"><img src="assets/badges/live-app.svg" alt="Featured Live App: endonet-studio.cloud.run" height="24" /></a>
 </p>
 
@@ -47,7 +48,9 @@ domains:
 
 </div>
 
-> **Featured Live Demo:** **[endonet-studio.cloud.run](https://endonet-studio.cloud.run)** — Liquid Glass multi-task surgical phase recognition studio built for [`surgery-phase-recognizer`](https://github.com/N1tyamz/surgery-phase-recognizer).
+**Live Apps:**
+- **Portfolio:** **[nityam-portfolio.wasmer.app](https://nityam-portfolio.wasmer.app/)** — Editorial Next.js + Tailwind showcase ([`ink-portfolio`](https://github.com/N1tyamz/ink-portfolio))
+- **AI Studio:** **[endonet-studio.cloud.run](https://endonet-studio.cloud.run)** — Liquid Glass multi-task surgical phase recognition studio ([`surgery-phase-recognizer`](https://github.com/N1tyamz/surgery-phase-recognizer))
 
 ---
 
