@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 396" width="100%">
+  <defs>
+    <clipPath id="cue-clip"><rect x="0.75" y="0.75" width="430.5" height="394.5" rx="18"/></clipPath>
+    <clipPath id="cue-banner-clip"><rect x="0" y="0" width="432" height="290"/></clipPath>
+    <linearGradient id="cue-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F8CE5C"/>
+      <stop offset="100%" stop-color="#F2BF42"/>
+    </linearGradient>
+    <filter id="cue-shadow" x="-15%" y="-15%" width="130%" height="150%">
+      <feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#92400E" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <g clip-path="url(#cue-clip)">
+    <rect width="432" height="396" fill="#12151E"/>
+
+    <g clip-path="url(#cue-banner-clip)">
+      <rect width="432" height="290" fill="url(#cue-bg)"/>
+
+      <!-- Top stat card (gently floating) -->
+      <g filter="url(#cue-shadow)">
+        <g transform="translate(46, 52)">
+          <animateTransform attributeName="transform" type="translate" values="46 52;46 47;46 52" dur="4.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+          <rect x="0" y="0" width="340" height="74" rx="18" fill="#FFFFFF"/>
+          <g transform="translate(26, 37)">
+            <polygon points="0.00,-10.50 2.70,-3.72 9.99,-3.24 4.37,1.42 6.17,8.49 0.00,4.60 -6.17,8.49 -4.37,1.42 -9.99,-3.24 -2.70,-3.72" fill="#EAB308"/>
+          </g>
+          <text x="58" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="750" fill="#18181B" letter-spacing="-0.2">1 star</text>
+          <text x="58" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6B7280">on GitHub</text>
+        </g>
+      </g>
+
+      <!-- Bottom stat card (floating out-of-phase) -->
+      <g filter="url(#cue-shadow)">
+        <g transform="translate(46, 144)">
+          <animateTransform attributeName="transform" type="translate" values="46 144;46 149;46 144" dur="4.6s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+          <rect x="0" y="0" width="340" height="74" rx="18" fill="#FFFDF6"/>
+          <!-- Upward push arrow -->
+          <g transform="translate(26, 37)" fill="none" stroke="#16A34A" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+            <animateTransform attributeName="transform" type="translate" values="26 38;26 34;26 38" dur="2.2s" repeatCount="indefinite"/>
+            <path d="M0 7V-7M-5.5 -1.5L0 -7L5.5 -1.5"/>
+          </g>
+          <text x="58" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="750" fill="#18181B" letter-spacing="-0.2">Last push</text>
+          <text x="58" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#6B7280">Dec 25, 2026</text>
+        </g>
+      </g>
+
+      <!-- Subtle live 4-stem synth badge -->
+      <text x="48" y="266" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" fill="#451A03" opacity="0.6">92 BPM · A MINOR · 4-STEM WEB AUDIO</text>
+      <rect x="352.0" y="264" width="4.5" height="4" rx="2.2" fill="#18181B" opacity="0.55"><animate attributeName="height" values="4;14;4" dur="0.90s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/><animate attributeName="y" values="264;254;264" dur="0.90s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></rect><rect x="359.5" y="264" width="4.5" height="6" rx="2.2" fill="#18181B" opacity="0.55"><animate attributeName="height" values="6;18;6" dur="1.15s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/><animate attributeName="y" values="262;250;262" dur="1.15s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></rect><rect x="367.0" y="264" width="4.5" height="5" rx="2.2" fill="#18181B" opacity="0.55"><animate attributeName="height" values="5;13;5" dur="0.78s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/><animate attributeName="y" values="263;255;263" dur="0.78s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></rect><rect x="374.5" y="264" width="4.5" height="4" rx="2.2" fill="#18181B" opacity="0.55"><animate attributeName="height" values="4;16;4" dur="1.05s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/><animate attributeName="y" values="264;252;264" dur="1.05s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/></rect>
+    </g>
+
+    <!-- Footer metadata -->
+    <g transform="translate(22, 312)">
+      <g transform="translate(0.0,0.0)">
+      <rect width="23" height="23" rx="5.1" fill="#3178C6"/>
+      <text x="12.0" y="16.6" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.0" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.4">TS</text>
+    </g>
+      <text x="33" y="17.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="750" fill="#F9FAFB" letter-spacing="-0.25">cue</text>
+      <text x="0" y="46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9CA3AF">Real audio engine: a four-stem loop (&quot;The Swan and</text>
+      <text x="0" y="66" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9CA3AF">the Moon&quot;, 92 BPM, A minor) synthesized live in browser</text>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="430.5" height="394.5" rx="18" fill="none" stroke="#262B38" stroke-width="1.2"/>
+</svg>

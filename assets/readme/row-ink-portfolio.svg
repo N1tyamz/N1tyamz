@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 86" width="100%">
+  <defs>
+    <clipPath id="ink-clip"><rect x="0.75" y="0.75" width="878.5" height="84.5" rx="15"/></clipPath>
+    <linearGradient id="ink-sheen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3178C6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3178C6" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#3178C6" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#ink-clip)">
+    <rect width="880" height="86" fill="#141720"/>
+    <rect x="-260" y="0" width="240" height="86" fill="url(#ink-sheen)" transform="skewX(-18)">
+      <animate attributeName="x" values="-280;1160" dur="8s" repeatCount="indefinite"/>
+    </rect>
+    <g transform="translate(24.0,27.0)">
+      <rect width="32" height="32" rx="7.0" fill="#3178C6"/>
+      <text x="16.6" y="23.0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.6" font-weight="800" fill="#FFFFFF" text-anchor="middle" letter-spacing="-0.4">TS</text>
+    </g>
+    <text x="74" y="39" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="750" fill="#F9FAFB" letter-spacing="-0.2">ink-portfolio</text>
+    <text x="74" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" fill="#9CA3AF">The Ink Portfolio of Nityam Jain — cybersecurity architect, applied AI builder and author. Next.js + Tailwind.</text>
+    <g transform="translate(838, 36)">
+      <animateTransform attributeName="transform" type="translate" values="838 36;841 33;838 36" dur="3.1s" repeatCount="indefinite"/>
+      <path d="M2 12L12 2M12 2H5M12 2V9" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="878.5" height="84.5" rx="15" fill="none" stroke="#262B38" stroke-width="1.2"/>
+</svg>

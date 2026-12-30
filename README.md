@@ -1,89 +1,83 @@
-<div align="center">
-
-<img src="assets/banner.png" alt="Nityam Jain (@N1tyamz) — Red Team, Applied AI & Web Systems" width="100%" />
-
-<br /><br />
-
-<p>
-  <img src="assets/badges/role.svg" alt="Track: Red Team, AI, Web" height="24" />
-  <img src="assets/badges/location.svg" alt="Base: Tokyo, JP" height="24" />
-  <img src="assets/badges/goal.svg" alt="Goal: Red Team Lead @ Lockheed Martin" height="24" />
-  <a href="https://nityam-portfolio.wasmer.app/"><img src="assets/badges/portfolio.svg" alt="Portfolio: nityam-portfolio.wasmer.app" height="24" /></a>
-  <a href="https://endonet-studio.cloud.run"><img src="assets/badges/live-app.svg" alt="Featured Live App: endonet-studio.cloud.run" height="24" /></a>
+<p align="center">
+  <a href="https://github.com/N1tyamz">
+    <img src="assets/readme/hero.svg" alt="Forlàn (@N1tyamz) — cybersecurity student · breaking things → fixing things → building things · red team · AI · web dev · future red team lead @LockheedMartin" width="100%" />
+  </a>
 </p>
 
-</div>
+<p align="center">
+  <a href="https://nityam-portfolio.wasmer.app/">
+    <img src="assets/readme/website-card.svg" alt="nityam-portfolio.wasmer.app — Visit my website" width="100%" />
+  </a>
+</p>
 
----
+## Projects
 
-### About Me
+<p align="center">
+  <a href="https://github.com/N1tyamz/surgery-phase-recognizer">
+    <img src="assets/readme/card-surgery.svg" alt="surgery-phase-recognizer — EndoNet Surgery Phase Recognizer on Cholec80 (PyTorch, BiLSTM/HMM) with Liquid Glass React + FastAPI Web Studio" width="100%" />
+  </a>
+</p>
 
-Cybersecurity student and builder operating at the intersection of **offensive security**, **applied medical AI**, and **interactive web systems**.
+<p align="center">
+  <a href="https://endonet-studio.cloud.run/">
+    <img src="assets/readme/btn-visit-website.svg" alt="Visit EndoNet Studio" height="40" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/N1tyamz/surgery-phase-recognizer">
+    <img src="assets/readme/btn-github-star-1.svg" alt="View surgery-phase-recognizer on GitHub (1 star)" height="40" />
+  </a>
+</p>
 
-```yaml
-identity:
-  name: Nityam Jain (Forlàn)
-  handle: "@N1tyamz"
-  base: Tokyo, JP
-  ethos: "breaking things -> fixing things -> building things"
-  target: "Red Team Lead @ Lockheed Martin"
+<br />
 
-domains:
-  - Offensive Security & SOC Engineering   # Wazuh, Sysmon, MITRE ATT&CK, Kafka/ELK
-  - Applied Computer Vision & Medical AI   # PyTorch, EndoNet, BiLSTM/HMM, ONNX Web
-  - Design-Driven Web & Audio Systems      # React, Next.js, TypeScript, Web Audio, FastAPI
-```
+<p align="center">
+  <a href="https://github.com/N1tyamz/covid-19-ct-classifier">
+    <img src="assets/readme/card-covid.svg" alt="covid-19-ct-classifier — COVID-19 CT scan classifier web app with in-browser ONNX inference (MobileNetV3-Large)" width="49%" />
+  </a>
+  <a href="https://github.com/N1tyamz/cue">
+    <img src="assets/readme/card-cue.svg" alt="cue — Real audio engine: four-stem loop synthesized live in the browser with Web Audio" width="49%" />
+  </a>
+</p>
 
----
+<p align="center">
+  <a href="https://covid-19-ct-classifier.wasmer.app/"><sub>🌐 COVID-19 CT Live App</sub></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/N1tyamz/covid-19-ct-classifier"><sub>GitHub ★ 1</sub></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/N1tyamz/cue"><sub>🎵 cue on GitHub ★ 1</sub></a>
+</p>
 
-### Selected Projects
+<br />
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/N1tyamz/Ransomware-detection-SOC-lab">
+    <img src="assets/readme/card-ransomware.svg" alt="Ransomware-detection-SOC-lab — Ransomware detection and SOC lab using Wazuh, Sysmon and Python with MITRE ATT&CK alert rules" width="49%" />
+  </a>
+  <a href="https://github.com/N1tyamz/Real_time_Threat_detection">
+    <img src="assets/readme/card-threat.svg" alt="Real_time_Threat_detection — Real-time threat detection with Kafka, Spark, Elasticsearch and Kibana" width="49%" />
+  </a>
+</p>
 
-| | |
-| :---: | :---: |
-| <a href="https://github.com/N1tyamz/surgery-phase-recognizer"><img src="assets/cards/surgery-phase-recognizer.svg" alt="surgery-phase-recognizer" width="100%" /></a> | <a href="https://github.com/N1tyamz/covid-19-ct-classifier"><img src="assets/cards/covid-19-ct-classifier.svg" alt="covid-19-ct-classifier" width="100%" /></a> |
-| <a href="https://github.com/N1tyamz/Ransomware-detection-SOC-lab"><img src="assets/cards/ransomware-soc-lab.svg" alt="Ransomware-detection-SOC-lab" width="100%" /></a> | <a href="https://github.com/N1tyamz/Real_time_Threat_detection"><img src="assets/cards/realtime-threat-detection.svg" alt="Real_time_Threat_detection" width="100%" /></a> |
-| <a href="https://github.com/N1tyamz/cue"><img src="assets/cards/cue.svg" alt="cue" width="100%" /></a> | <a href="https://github.com/N1tyamz/ink-portfolio"><img src="assets/cards/ink-portfolio.svg" alt="ink-portfolio" width="100%" /></a> |
+<p align="center">
+  <a href="https://github.com/N1tyamz/Ransomware-detection-SOC-lab"><sub>🛡️ SOC Lab on GitHub</sub></a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://sentinel-threat-console-jat64b.freebuff.site/"><sub>🌐 Sentinel Threat Console</sub></a>
+  &nbsp;&middot;&nbsp;
+  <a href="https://github.com/N1tyamz/Real_time_Threat_detection"><sub>GitHub</sub></a>
+</p>
 
-</div>
+## More projects
 
-**Live Apps:**
-- **Portfolio:** **[nityam-portfolio.wasmer.app](https://nityam-portfolio.wasmer.app/)** — Editorial Next.js + Tailwind showcase ([`ink-portfolio`](https://github.com/N1tyamz/ink-portfolio))
-- **AI Studio:** **[endonet-studio.cloud.run](https://endonet-studio.cloud.run)** — Liquid Glass multi-task surgical phase recognition studio ([`surgery-phase-recognizer`](https://github.com/N1tyamz/surgery-phase-recognizer))
+<p align="center">
+  <a href="https://github.com/N1tyamz/ink-portfolio">
+    <img src="assets/readme/row-ink-portfolio.svg" alt="ink-portfolio — The Ink Portfolio of Nityam Jain" width="100%" />
+  </a>
+</p>
 
----
+<br />
 
-### GitHub Telemetry & Languages
-
-<div align="center">
-  <img src="assets/metrics-card.svg" alt="N1tyamz real GitHub metrics and language distribution" width="100%" />
-</div>
-
----
-
-### Technical Arsenal
-
-<div align="center">
-  <p>
-    <img src="assets/badges/stack-sec.svg" alt="Security Stack" height="24" />
-    <img src="assets/badges/stack-ai.svg" alt="AI and ML Stack" height="24" />
-  </p>
-  <p>
-    <img src="assets/badges/stack-web.svg" alt="Web Stack" height="24" />
-    <img src="assets/badges/stack-infra.svg" alt="Infrastructure Stack" height="24" />
-  </p>
-</div>
-
-| Pillar | Tools & Frameworks |
-| :--- | :--- |
-| **Security & Detection** | Wazuh, Sysmon, MITRE ATT&CK mapping, Apache Kafka, Spark Streaming, Elasticsearch, Kibana, incident response workflows |
-| **Applied AI & Vision** | PyTorch, Torchvision, ONNX Runtime Web, OpenCV, AlexNet / ResNet50, BiLSTM, HMM (Viterbi), scikit-learn |
-| **Frontend & Creative** | React 19, Next.js, TypeScript, Vanilla CSS (Liquid Glass), Tailwind CSS, Motion, Lottie Web, Web Audio API |
-| **Backend & Cloud** | Python, FastAPI, Uvicorn, Docker, Google Cloud Run, Google Colab (GPU), Git & GitHub Actions |
-
----
-
-<div align="center">
-  <img src="assets/footer.svg" alt="breaking things -> fixing things -> building things" width="100%" />
-</div>
+<p align="center">
+  <a href="https://github.com/N1tyamz">
+    <img src="assets/readme/btn-github-footer.svg" alt="GitHub — @N1tyamz" height="42" />
+  </a>
+</p>

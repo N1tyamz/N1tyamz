@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 82" width="100%">
+  <defs>
+    <clipPath id="web-clip"><rect x="0.75" y="0.75" width="878.5" height="80.5" rx="15"/></clipPath>
+    <linearGradient id="shimmer" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.045"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#web-clip)">
+    <rect width="880" height="82" fill="#141720"/>
+    <!-- Subtle traveling shimmer sheen -->
+    <rect x="-260" y="0" width="240" height="82" fill="url(#shimmer)" transform="skewX(-18)">
+      <animate attributeName="x" values="-280;1160" dur="6.5s" repeatCount="indefinite"/>
+    </rect>
+
+    <!-- White rounded globe icon tile -->
+    <rect x="20" y="18" width="46" height="46" rx="12" fill="#F9FAFB"/>
+    <g transform="translate(31, 29)" fill="none" stroke="#111827" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="12" cy="12" r="9.2"/>
+      <path d="M2.8 12h18.4"/>
+      <path d="M12 2.8a14 14 0 0 1 3.6 9.2A14 14 0 0 1 12 21.2a14 14 0 0 1-3.6-9.2A14 14 0 0 1 12 2.8z"/>
+    </g>
+
+    <text x="82" y="38" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#F9FAFB" letter-spacing="-0.25">nityam-portfolio.wasmer.app</text>
+    <text x="82" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#8B94A6">Visit my website</text>
+
+    <!-- Subtle animated ↗ arrow -->
+    <g transform="translate(838, 34)">
+      <animateTransform attributeName="transform" type="translate" values="838 34;841 31;838 34" dur="2.8s" repeatCount="indefinite" calcMode="spline" keySplines="0.4 0 0.2 1;0.4 0 0.2 1"/>
+      <path d="M2 12L12 2M12 2H5M12 2V9" fill="none" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <rect x="0.75" y="0.75" width="878.5" height="80.5" rx="15" fill="none" stroke="#262B38" stroke-width="1.2"/>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 168 44" width="168" height="44">
+  <rect x="0.75" y="0.75" width="166.5" height="42.5" rx="12" fill="#171B26" stroke="#262B38" stroke-width="1.2"/>
+  <g transform="translate(21.3, 0)">
+    <g transform="translate(0, 14)" fill="none" stroke="#F9FAFB" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="8" r="6.8"/><path d="M1.2 8h13.6"/><path d="M8 1.2a10 10 0 0 1 2.6 6.8A10 10 0 0 1 8 14.8 10 10 0 0 1 5.4 8 10 10 0 0 1 8 1.2z"/></g>
+  </g>
+  <text x="45.3" y="26.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F9FAFB">Visit website</text>
+  
+</svg>
